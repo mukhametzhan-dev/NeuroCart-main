@@ -279,7 +279,10 @@ Distributed under the MIT License. See `LICENSE` for more information.
 | Name         | Role                     | GitHub Profile                                             |
 |--------------|--------------------------|------------------------------------------------------------|
 | Mukhametzhan | Fullstack + DevOps       | [@mukhametzhan-dev](https://github.com/mukhametzhan-dev)  |
-| Olzhas       | Backend + DB Engineer    | [@OlzhasUssenbaev](https://github.com/OlzhasUssenbaev)     |
+| Beknur        | Backend + DB Engineer    | [@Beknur Ospan](https://github.com/beknurospan)     |
+| Zhanibek        | Testing Automation    | [@Zhanibek Ali](https://github.com/javerliyex)    |
+
+📌 **Project Link**: [NeuroCart](https://github.com/mukhametzhan-dev/NeuroCart)
 
 📌 **Project Link**: [NeuroCart](https://github.com/mukhametzhan-dev/NeuroCart)
 
